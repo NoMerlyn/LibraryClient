@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LibraryClient/LibraryClient.csproj" />
+  <Project Path="LibraryCore/LibraryCore.csproj" />
+  <Project Path="LibraryTests/LibraryTests.csproj" />
+</Solution>
